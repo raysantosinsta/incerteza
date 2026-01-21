@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Heisenberg",
+  "description": "Uma simulação interativa e educacional do Princípio da Incerteza de Heisenberg, demonstrando a relação fundamental entre posição e momento através da mecânica quântica ondulatória.",
+  "requestFramePermissions": []
+}
